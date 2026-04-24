@@ -11,6 +11,12 @@
       "vpv2":           { "name": "PV Voltage MPPT2" },
       "ipv2":           { "name": "PV Current MPPT2" },
       "ppv2":           { "name": "PV Power MPPT2" },
+      "vpv3":           { "name": "PV Voltage MPPT3" },
+      "ipv3":           { "name": "PV Current MPPT3" },
+      "ppv3":           { "name": "PV Power MPPT3" },
+      "vpv4":           { "name": "PV Voltage MPPT4" },
+      "ipv4":           { "name": "PV Current MPPT4" },
+      "ppv4":           { "name": "PV Power MPPT4" },
       "pdc_total":      { "name": "Total DC Power" },
       "e_today":        { "name": "Energy Today" },
       "e_total":        { "name": "Energy Total" },
@@ -33,7 +39,7 @@
     "step": {
       "user": {
         "title": "SolaX Inverter Setup",
-        "description": "Select your inverter model and enter the serial number of your SolaX Pocket WiFi module (e.g. 30M341010L0619). You can find it on the label of the WiFi dongle.",
+        "description": "Select your inverter model and enter the serial number printed on the label of the inverter or WiFi module (e.g. 30N681020H0YEV for 4-in-1, 30M341010L0619 for 2-in-1).",
         "data": {
           "inverter_type": "Inverter Model",
           "serial_number": "Serial Number"
@@ -50,7 +56,8 @@
   "selector": {
     "inverter_type": {
       "options": {
-        "x1_micro_2in1": "X1-Micro 2 in 1"
+        "x1_micro_2in1": "X1-Micro 2 in 1",
+        "x1_micro_4in1": "X1-Micro 4 in 1"
       }
     }
   }

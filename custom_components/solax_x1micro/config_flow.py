@@ -18,7 +18,7 @@ from .const import (
     CONF_INVERTER_TYPE,
     CONF_SERIAL_NUMBER,
     DOMAIN,
-    INVERTER_TYPE_X1_MICRO_2IN1,
+    INVERTER_TYPE_X1_MICRO_4IN1,
     INVERTER_TYPES,
 )
 
@@ -28,7 +28,7 @@ _SN_RE = re.compile(r"^[A-Za-z0-9]{5,21}$")
 STEP_USER_DATA_SCHEMA = vol.Schema(
     {
         vol.Required(
-            CONF_INVERTER_TYPE, default=INVERTER_TYPE_X1_MICRO_2IN1
+            CONF_INVERTER_TYPE, default=INVERTER_TYPE_X1_MICRO_4IN1
         ): SelectSelector(
             SelectSelectorConfig(
                 options=list(INVERTER_TYPES.keys()),

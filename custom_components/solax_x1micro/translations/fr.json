@@ -11,6 +11,12 @@
       "vpv2":           { "name": "Tension PV MPPT2" },
       "ipv2":           { "name": "Courant PV MPPT2" },
       "ppv2":           { "name": "Puissance PV MPPT2" },
+      "vpv3":           { "name": "Tension PV MPPT3" },
+      "ipv3":           { "name": "Courant PV MPPT3" },
+      "ppv3":           { "name": "Puissance PV MPPT3" },
+      "vpv4":           { "name": "Tension PV MPPT4" },
+      "ipv4":           { "name": "Courant PV MPPT4" },
+      "ppv4":           { "name": "Puissance PV MPPT4" },
       "pdc_total":      { "name": "Puissance DC totale" },
       "e_today":        { "name": "Énergie du jour" },
       "e_total":        { "name": "Énergie totale" },
@@ -33,7 +39,7 @@
     "step": {
       "user": {
         "title": "Configuration de l’onduleur SolaX",
-        "description": "Sélectionnez votre modèle d’onduleur et saisissez le numéro de série de votre module WiFi SolaX Pocket (ex. 30M341010L0619). Vous pouvez le trouver sur l’étiquette du dongle WiFi.",
+        "description": "Sélectionnez votre modèle d’onduleur et saisissez le numéro de série imprimé sur l’étiquette de l’onduleur ou du module WiFi (ex. 30N681020H0YEV pour le 4 en 1, 30M341010L0619 pour le 2 en 1).",
         "data": {
           "inverter_type": "Modèle d’onduleur",
           "serial_number": "Numéro de série"
@@ -50,7 +56,8 @@
   "selector": {
     "inverter_type": {
       "options": {
-        "x1_micro_2in1": "X1-Micro 2 en 1"
+        "x1_micro_2in1": "X1-Micro 2 en 1",
+        "x1_micro_4in1": "X1-Micro 4 en 1"
       }
     }
   }
