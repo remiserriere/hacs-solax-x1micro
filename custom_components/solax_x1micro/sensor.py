@@ -121,6 +121,56 @@ SENSORS: tuple[SolaxSensorEntityDescription, ...] = (
         state_class=SensorStateClass.MEASUREMENT,
         value_fn=lambda d: d.get("ppv2_W"),
     ),
+    # ── PV MPPT3 (4-in-1 only) ───────────────────────────────────────────────
+    SolaxSensorEntityDescription(
+        key="vpv3",
+        translation_key="vpv3",
+        native_unit_of_measurement=UnitOfElectricPotential.VOLT,
+        device_class=SensorDeviceClass.VOLTAGE,
+        state_class=SensorStateClass.MEASUREMENT,
+        value_fn=lambda d: d.get("vpv3_V"),
+    ),
+    SolaxSensorEntityDescription(
+        key="ipv3",
+        translation_key="ipv3",
+        native_unit_of_measurement=UnitOfElectricCurrent.AMPERE,
+        device_class=SensorDeviceClass.CURRENT,
+        state_class=SensorStateClass.MEASUREMENT,
+        value_fn=lambda d: d.get("ipv3_A"),
+    ),
+    SolaxSensorEntityDescription(
+        key="ppv3",
+        translation_key="ppv3",
+        native_unit_of_measurement=UnitOfPower.WATT,
+        device_class=SensorDeviceClass.POWER,
+        state_class=SensorStateClass.MEASUREMENT,
+        value_fn=lambda d: d.get("ppv3_W"),
+    ),
+    # ── PV MPPT4 (4-in-1 only) ───────────────────────────────────────────────
+    SolaxSensorEntityDescription(
+        key="vpv4",
+        translation_key="vpv4",
+        native_unit_of_measurement=UnitOfElectricPotential.VOLT,
+        device_class=SensorDeviceClass.VOLTAGE,
+        state_class=SensorStateClass.MEASUREMENT,
+        value_fn=lambda d: d.get("vpv4_V"),
+    ),
+    SolaxSensorEntityDescription(
+        key="ipv4",
+        translation_key="ipv4",
+        native_unit_of_measurement=UnitOfElectricCurrent.AMPERE,
+        device_class=SensorDeviceClass.CURRENT,
+        state_class=SensorStateClass.MEASUREMENT,
+        value_fn=lambda d: d.get("ipv4_A"),
+    ),
+    SolaxSensorEntityDescription(
+        key="ppv4",
+        translation_key="ppv4",
+        native_unit_of_measurement=UnitOfPower.WATT,
+        device_class=SensorDeviceClass.POWER,
+        state_class=SensorStateClass.MEASUREMENT,
+        value_fn=lambda d: d.get("ppv4_W"),
+    ),
     # ── DC Total ─────────────────────────────────────────────────────────────
     SolaxSensorEntityDescription(
         key="pdc_total",
